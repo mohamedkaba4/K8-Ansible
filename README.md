@@ -1,6 +1,6 @@
 # Kubernetes Infrastructure Automation
 
-Ansible-based infrastructure automation for a multi-node Kubernetes home lab running across two Mac hosts using UTM virtual machines.
+Ansible-based infrastructure automation for a multi-node Kubernetes home lab running across two Mac hosts using UTM virtual machines running Ubuntu.
 
 ## Overview
 
